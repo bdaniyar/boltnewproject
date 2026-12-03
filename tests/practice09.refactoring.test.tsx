@@ -47,7 +47,7 @@ type PanelCase = {
 const cases: PanelCase[] = [
   { id: 'P09-01 past start', start: '08:00', end: '08:30', status: 'Unavailable for 08:00–08:30', colour: 'rose', feedback: ['Start time must be after the current time (09:00).'] },
   { id: 'P09-02 reversed range', start: '12:30', end: '12:00', status: 'Unavailable for 12:30–12:00', colour: 'rose', feedback: ['Start time must be earlier than end time.'] },
-  { id: 'P09-03 duration 121 minutes', start: '12:00', end: '14:01', status: 'Unavailable for 12:00–14:01', colour: 'rose', feedback: ['Booking duration is 121 minutes — the maximum allowed is 120 minutes.'] },
+  { id: 'P09-03 duration 121 minutes', start: '12:00', end: '14:01', status: 'Unavailable for 12:00–14:01', colour: 'rose', feedback: ['Booking duration is 121 minutes. The maximum is 120 minutes. Choose a shorter time slot.'] },
   { id: 'P09-04 blocked room', start: '11:00', end: '12:00', blocked: true, status: 'Unavailable — room is blocked', colour: 'amber', feedback: ['Room A-102 is currently blocked and cannot be booked.'] },
   { id: 'P09-05 genuine overlap', start: '10:30', end: '11:30', status: 'Unavailable for 10:30–11:30', colour: 'rose', feedback: ['Overlaps existing booking by Lab Team 3 (10:00–11:00).'] },
   { id: 'P09-06 touching after booking', start: '11:00', end: '12:00', status: 'Available for 11:00–12:00', colour: 'emerald', feedback: [] },

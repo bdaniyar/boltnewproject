@@ -213,7 +213,7 @@ try {
   activeCheck = 'INT02';
   await setTimes('12:00', '14:01');
   await expect(page.getByRole('status')).toHaveText('Unavailable for 12:00–14:01');
-  await expect(page.getByText('Booking duration is 121 minutes — the maximum allowed is 120 minutes.', { exact: true })).toBeVisible();
+  await expect(page.getByText('Booking duration is 121 minutes. The maximum is 120 minutes. Choose a shorter time slot.', { exact: true })).toBeVisible();
   assert.deepEqual(await helperResult(720, 841), { availability: 'unavailable', valid: false });
   passed('INT02', 'UI and imported real helper reject 121 minutes with an exact duration message.');
 
