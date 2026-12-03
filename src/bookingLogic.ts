@@ -38,7 +38,7 @@ function validateDuration(start: number, end: number): ValidationResult {
   if (duration > 120) {
     return {
       valid: false,
-      messages: [`Booking duration is ${duration} minutes — the maximum allowed is 120 minutes.`],
+      messages: [`Booking duration is ${duration} minutes. The maximum is 120 minutes. Choose a shorter time slot.`],
     };
   }
   return { valid: true, messages: [] };

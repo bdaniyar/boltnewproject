@@ -1,0 +1,7 @@
+
+  VITE v5.4.8  ready in 1032 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme

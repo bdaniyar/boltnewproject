@@ -1,0 +1,128 @@
+{
+  "platform": "code",
+  "origin": "http://127.0.0.1:5173/",
+  "startTime": "2026-12-03T08:10:48.770Z",
+  "endTime": "2026-12-03T08:10:54.252Z",
+  "results": [],
+  "security": [],
+  "pageErrors": []
+}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+ExpectError: expect(locator).toBeVisible() failed
+
+Locator: getByRole('button', { name: 'Check Availability', exact: true })
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" getByRole('button', { name: 'Check Availability', exact: true }) with timeout 5000ms
+  - waiting for getByRole('button', { name: 'Check Availability', exact: true })
+
+    at captureRawStack (/private/tmp/smartcampus-practice13-20261203/worktree/node_modules/playwright-core/lib/coreBundle.js:9282:17)
+    at callMatcherAsStep (/private/tmp/smartcampus-practice13-20261203/worktree/node_modules/playwright/lib/matchers/expect.js:13316:57)
+    at Object.toBeVisible (/private/tmp/smartcampus-practice13-20261203/worktree/node_modules/playwright/lib/matchers/expect.js:13308:23)
+    at /private/tmp/smartcampus-practice13-20261203/worktree/practice12/tools/check-ui.mjs:76:24 {
+  matcherResult: {
+    message: 'expect(locator).toBeVisible() failed\n' +
+      '\n' +
+      "Locator: getByRole('button', { name: 'Check Availability', exact: true })\n" +
+      'Expected: visible\n' +
+      'Timeout: 5000ms\n' +
+      'Error: element(s) not found\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toBeVisible" getByRole('button', { name: 'Check Availability', exact: true }) with timeout 5000ms\n` +
+      "  - waiting for getByRole('button', { name: 'Check Availability', exact: true })\n",
+    pass: false,
+    actual: undefined,
+    name: 'toBeVisible',
+    expected: 'visible',
+    log: [
+      `  - Expect "toBeVisible" getByRole('button', { name: 'Check Availability', exact: true }) with timeout 5000ms`,
+      "  - waiting for getByRole('button', { name: 'Check Availability', exact: true })"
+    ],
+    timeout: 5000,
+    ariaSnapshot: '- banner:\n' +
+      '  - img\n' +
+      '  - heading "Smart Campus Room Checker" [level=1]\n' +
+      '  - paragraph: Check availability of study spaces\n' +
+      '  - img\n' +
+      '  - text: Current Time\n' +
+      '  - spinbutton "Current hour": "10"\n' +
+      '  - text: ":"\n' +
+      '  - spinbutton "Current minute": "0"\n' +
+      '  - text: (10:00)\n' +
+      '- main:\n' +
+      '  - heading "Rooms" [level=2]\n' +
+      '  - text: "5"\n' +
+      '  - button "A-101 Innovation Hall 30 Available":\n' +
+      '    - heading "A-101" [level=3]\n' +
+      '    - paragraph:\n' +
+      '      - img\n' +
+      '      - text: Innovation Hall\n' +
+      '    - img\n' +
+      '    - text: "30"\n' +
+      '    - img\n' +
+      '    - text: Available\n' +
+      '  - button "A-102 Innovation Hall 20 Unavailable":\n' +
+      '    - heading "A-102" [level=3]\n' +
+      '    - paragraph:\n' +
+      '      - img\n' +
+      '      - text: Innovation Hall\n' +
+      '    - img\n' +
+      '    - text: "20"\n' +
+      '    - img\n' +
+      '    - text: Unavailable\n' +
+      '  - button "B-201 Science Wing 40 Blocked" [disabled]:\n' +
+      '    - heading "B-201" [level=3]\n' +
+      '    - paragraph:\n' +
+      '      - img\n' +
+      '      - text: Science Wing\n' +
+      '    - img\n' +
+      '    - text: "40"\n' +
+      '    - img\n' +
+      '    - text: Blocked\n' +
+      '  - button "B-202 Science Wing 15 Available":\n' +
+      '    - heading "B-202" [level=3]\n' +
+      '    - paragraph:\n' +
+      '      - img\n' +
+      '      - text: Science Wing\n' +
+      '    - img\n' +
+      '    - text: "15"\n' +
+      '    - img\n' +
+      '    - text: Available\n' +
+      '  - button "C-301 Library Tower 50 Available":\n' +
+      '    - heading "C-301" [level=3]\n' +
+      '    - paragraph:\n' +
+      '      - img\n' +
+      '      - text: Library Tower\n' +
+      '    - img\n' +
+      '    - text: "50"\n' +
+      '    - img\n' +
+      '    - text: Available\n' +
+      '  - text: Select a room to view its schedule timeline.\n' +
+      '  - heading "Check Room Availability" [level=2]:\n' +
+      '    - img\n' +
+      '    - text: Check Room Availability\n' +
+      '  - paragraph: Select a room to check availability.\n' +
+      '  - heading "Booking Rules" [level=3]:\n' +
+      '    - img\n' +
+      '    - text: Booking Rules\n' +
+      '  - list:\n' +
+      '    - listitem: · Times must be within 00:00–24:00\n' +
+      '    - listitem: · Start must be after the current time\n' +
+      '    - listitem: "· Maximum duration: 120 minutes"\n' +
+      '    - listitem: · Blocked rooms cannot be booked\n' +
+      '    - listitem: · Touching endpoints are allowed (e.g. 10:00–11:00 & 11:00–12:00)\n' +
+      '- contentinfo:\n' +
+      '  - text: Smart Campus · Fictional sample data · No real bookings ·\n' +
+      '  - link "Practice 12 duration checker":\n' +
+      '    - /url: "?practice=12"'
+  }
+}
+
+Node.js v22.22.0

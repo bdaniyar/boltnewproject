@@ -1,0 +1,6 @@
+GitHub PR #5 changed-file patches match the local code commit exactly.
+The only production change is the template literal in src/bookingLogic.ts:41.
+BookingPanel and explanation classifier are unchanged. Both old and new literals begin with "Booking duration is ".
+The dependency lockfile, fixtures, package scripts, styling and CI workflow match the baseline.
+The four test changes each replace one complete expected string. Test declarations are unchanged.
+The exact baseline and feature suites each collected 105 Vitest tests.
