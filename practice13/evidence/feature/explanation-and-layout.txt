@@ -1,0 +1,9 @@
+{
+  "width": {
+    "viewport": 375,
+    "body": 375
+  },
+  "reason": "TOO_LONG",
+  "explanation": "Choose a time slot of 120 minutes or less.",
+  "bookingStatus": "Unavailable for 12:00–14:01"
+}

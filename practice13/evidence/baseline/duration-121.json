@@ -1,0 +1,10 @@
+{
+  "revision": "308c5e3cfe2ddd590ca6324ad2cae3e74b4e3b25",
+  "browser": "158.0.8127.89",
+  "origin": "http://127.0.0.1:5173/",
+  "room": "A-102",
+  "start": "12:00",
+  "end": "14:01",
+  "status": "Unavailable for 12:00–14:01",
+  "feedback": "Booking duration is 121 minutes — the maximum allowed is 120 minutes."
+}
